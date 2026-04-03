@@ -1,0 +1,32 @@
+:root {
+  /* Primary Colors */
+  --primary: #6C5CE7;
+  --primary-hover: #5A4BDE;
+  --secondary: #A29BFE;
+  
+  /* Text Colors */
+  --text-dark: #2D3436;
+  --text-light: #636E72;
+  --text-inverse: #FFFFFF;
+  
+  /* Backgrounds */
+  --bg-main: #F4F6F8;
+  --bg-card: #FFFFFF;
+  --bg-input: #F8F9FA;
+  
+  /* Status Colors */
+  --success: #00B894;
+  --danger: #FF7675;
+  --warning: #FDCB6E;
+  
+  /* Layout */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.07);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
